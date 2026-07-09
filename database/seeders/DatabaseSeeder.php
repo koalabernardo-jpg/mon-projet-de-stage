@@ -14,16 +14,8 @@ class DatabaseSeeder extends Seeder
             MagasinSeeder::class,
             MaterielSeeder::class,
             UserSeeder::class,
+             RolePermissionSeeder::class, // ← ajoute ici
         ]);
 
-        $this->call([
-    CategorieSeeder::class,
-    FournisseurSeeder::class,
-    AgentSeeder::class,
-    MagasinSeeder::class,
-    MaterielSeeder::class,
-    UserSeeder::class,
-    RolePermissionSeeder::class, // ← ajoute ici
-        ]);
     }
 }
